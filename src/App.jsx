@@ -5,16 +5,19 @@ import NotFound from './pages/NotFound';
 import ReportDetail from './pages/ReportDetail';
 import Reports from './pages/Reports';
 import Track from './pages/Track';
+import Layout from './components/layout/Layout';
 
 function App() {
   return (
     <Routes>
-      <Route path='/' element={<Home />} />
-      <Route path='/reports/:id' element={<ReportDetail />} />
-      <Route path='/new' element={<NewReport />} />
-      <Route path='/reports' element={<Reports />} />
-      <Route path='/track' element={<Track />} />
-      <Route path='*' element={<NotFound />} />
+        <Route element ={<Layout />}>
+          <Route path='/' element={<Home />} />
+          <Route path='/reports/:id' element={<ReportDetail />} />
+          <Route path='/new' element={<NewReport />} />
+          <Route path='/reports' element={<Reports />} />
+          <Route path='/track' element={<Track />} />
+          <Route path='*' element={<NotFound />} />
+        </Route>
     </Routes>
   );
 }
