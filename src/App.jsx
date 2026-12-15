@@ -6,6 +6,7 @@ import ReportDetail from './pages/ReportDetail';
 import Reports from './pages/Reports';
 import Track from './pages/Track';
 import Layout from './components/layout/Layout';
+import About from './pages/About';
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
           <Route path='/reports' element={<Reports />} />
           <Route path='/track' element={<Track />} />
           <Route path='*' element={<NotFound />} />
+          <Route path ='about' element ={<About />} />
         </Route>
     </Routes>
   );
