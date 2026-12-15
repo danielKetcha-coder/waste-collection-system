@@ -9,7 +9,7 @@ const linkClass = ({ isActive }) =>
 
   return (
 
-<nav className="bg-primary-dark fixed w-full z-20 top-0 start-0 border-b border-primary">
+<nav className="bg-green-800 fixed w-full z-20 top-0 start-0 border-b border-primary">
  <div className="max-w-screen-xl flex items-center mx-auto py-6 px-4">
 
   {/* Bloc 1 : logo, à gauche */}
