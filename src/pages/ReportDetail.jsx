@@ -2,7 +2,7 @@ import React from 'react'
 
 const ReportDetail = () => {
   return (
-    <div>ReportDetail</div>
+    <div  >ReportDetail</div>
   )
 }
 

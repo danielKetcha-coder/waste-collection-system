@@ -13,7 +13,7 @@ const handleClick = () =>{
   });
 };
   return (
-    <div>
+    <div >
       <h1 className='text-3xl font-bold text-green-700'>Accueil</h1>
       <button
         className='mt-4 rounded-lg bg-green-700 px-4 py-2 text-white'
