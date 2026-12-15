@@ -9,6 +9,8 @@ const Navbar = () => {
         <NavLink to = '/reports' > SIGNALEMENT</NavLink>
         <NavLink to = '/new' > SIGNALER</NavLink>
         <NavLink to = '/track' > SUIVIE</NavLink>
+        <NavLink to = '/about' > ABOUT US</NavLink>
+        
     </nav>
     
   )
