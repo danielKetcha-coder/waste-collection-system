@@ -21,11 +21,8 @@ const Footer = () => {
           <div className="mb-4 md:mb-0">
             <NavLink to="/" className="flex items-center gap-3">
 
-              <img
-                src="https://flowbite.com/docs/images/logo.svg"
-                className="h-9"
-                alt="TeamClean Logo"
-              />
+              <img src="/favicon.svg" className="h-9" alt="Logo TeamClean" />
+
 
               <span className="text-2xl font-bold tracking-wide text-white">
                 TeamClean

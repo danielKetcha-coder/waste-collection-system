@@ -15,7 +15,7 @@ const linkClass = ({ isActive }) =>
   {/* Bloc 1 : logo, à gauche */}
   <div className="flex-1">
     <NavLink to="/" className="inline-flex items-center space-x-3">
-      <img src="https://flowbite.com/docs/images/logo.svg" className="h-9" alt="Logo TeamClean" />
+      <img src="/favicon.svg" className="h-9" alt="Logo TeamClean" />
       <span className="text-xl text-white font-semibold whitespace-nowrap">TeamClean</span>
     </NavLink>
   </div>
