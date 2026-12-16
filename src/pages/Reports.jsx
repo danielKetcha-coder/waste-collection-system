@@ -1,3 +1,4 @@
+ 
 import { Link } from 'react-router';
 import { useReports } from '../context/ReportsContext';
 import { categories } from '../data/categories';
@@ -37,3 +38,4 @@ function Reports() {
 }
 
 export default Reports;
+ 
