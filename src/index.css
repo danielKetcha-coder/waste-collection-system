@@ -5,4 +5,10 @@
   --color-primary-dark: #1b5e20;
   --color-surface: #f7faf7;
   --color-ink: #1b1b1b;
+  --color-status-submitted: #757575;
+  --color-status-validated: #0277bd;
+  --color-status-scheduled: #f9a825;
+  --color-status-progress: #ef6c00;
+  --color-status-collected: #2e7d32;
+  --color-status-rejected: #c62828;
 }
